@@ -15,19 +15,21 @@
 
 <h2>1. Quién usa la aplicación</h2>
 <p>Publicador Productora es una herramienta de escritorio de uso exclusivo de su propietaria. Solo se conecta a sus propias
-cuentas: los canales de YouTube y las páginas de Facebook e Instagram de Código del Fraude y Map of the Forgotten.</p>
+cuentas: los canales de YouTube, las páginas de Facebook e Instagram y las cuentas de TikTok de Código del Fraude y Map of the Forgotten.</p>
 
 <h2>2. Datos a los que accede</h2>
 <ul>
  <li><strong>YouTube (API de datos de YouTube):</strong> identificador del canal autorizado, lista de sus subidas recientes y el estado de los vídeos que la propia herramienta sube. Lo usa para comprobar que publica en el canal correcto, subir vídeos, miniaturas y subtítulos, y programar su publicación.</li>
- <li><strong>Facebook e Instagram (API Graph de Meta):</strong> identificador de la página y de la cuenta de Instagram vinculada, y el estado de las publicaciones que la herramienta crea. Lo usa para publicar Reels e historias.</li>
+ <li><strong>Facebook e Instagram (API Graph de Meta):</strong> identificador de la página y de la cuenta de Instagram vinculada, el límite de publicación disponible, la lista de publicaciones recientes de la propia página (solo para no publicar dos veces lo mismo) y el estado de las publicaciones que la herramienta crea. Lo usa para publicar Reels e historias.</li>
+ <li><strong>TikTok (Content Posting API):</strong> información básica del perfil autorizado (identificador y nombre) y el estado de los vídeos que la herramienta envía. Lo usa únicamente para enviar vídeos como borrador a la bandeja de la propia cuenta; la propietaria los revisa y publica desde la aplicación de TikTok.</li>
 </ul>
 <p>No accede a datos de espectadores, comentarios, mensajes, estadísticas ni a cuentas de otras personas.</p>
 
 <h2>3. Cómo se guardan</h2>
 <p>Las autorizaciones se guardan únicamente en el ordenador de la propietaria, cifradas con la protección de datos de
-Windows (DPAPI), con un archivo separado por canal. No se envían a ningún servidor propio ni de terceros, no se venden,
+Windows (DPAPI), con un archivo separado por canal. La herramienta guarda además, en ese mismo ordenador, un registro de sus operaciones (identificadores de los vídeos y publicaciones creados, fechas y resultados) para evitar duplicados y poder revisar incidencias. No se envían a ningún servidor propio ni de terceros, no se venden,
 no se comparten y no se usan para publicidad ni para entrenar modelos de inteligencia artificial.</p>
+<p>Las autorizaciones se conservan hasta que la propietaria las retira; el registro de operaciones se conserva mientras se usa la herramienta.</p>
 <p>El uso que hace esta aplicación de la información recibida de las API de Google cumple la
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>,
 incluidos los requisitos de uso limitado.</p>
@@ -35,26 +37,37 @@ incluidos los requisitos de uso limitado.</p>
 <h2>4. Servicios de terceros</h2>
 <p>Al usar los servicios de YouTube y Meta se aplican también los
 <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la
-<a href="https://policies.google.com/privacy">Política de privacidad de Google</a>, así como las
-<a href="https://www.facebook.com/privacy/policy/">políticas de Meta</a>.</p>
+<a href="https://policies.google.com/privacy">Política de privacidad de Google</a>, las
+<a href="https://www.facebook.com/privacy/policy/">políticas de Meta</a> y la
+<a href="https://www.tiktok.com/legal/privacy-policy">Política de privacidad de TikTok</a>.</p>
 
 <h2>5. Cómo retirar el acceso</h2>
 <ul>
  <li>Google / YouTube: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> → «Publicador Productora» → Quitar acceso.</li>
  <li>Facebook / Instagram: Configuración → Integraciones comerciales → eliminar «Publicador Productora».</li>
+ <li>TikTok: Ajustes y privacidad → Seguridad → Aplicaciones y servicios → eliminar «Publicador Productora».</li>
 </ul>
 <p>Al retirar el acceso, la autorización guardada deja de funcionar y puede borrarse del ordenador.</p>
 
+<h2 id="eliminar-datos">6. Eliminación de datos</h2>
+<p>La aplicación no tiene servidores: no guarda datos de Google, Meta ni TikTok fuera del ordenador de su propietaria. Para eliminar todos los datos:</p>
+<ol>
+ <li>Retira el acceso de «Publicador Productora» en cada plataforma, como se indica en el apartado 5.</li>
+ <li>Borra en el ordenador las autorizaciones cifradas y el registro de operaciones de la herramienta.</li>
+</ol>
+<p>También puede solicitarse la eliminación escribiendo a la dirección de contacto que figura al pie; se atenderá en un plazo máximo de 30 días.</p>
+
 <h2>English summary</h2>
-<p>Publicador Productora is a private desktop tool used only by its owner on her own YouTube channels and Facebook/Instagram
-pages. It accesses only the channel/page identifiers and the status of the videos it uploads, in order to upload videos,
+<p>Publicador Productora is a private desktop tool used only by its owner on her own YouTube channels, Facebook/Instagram
+pages and TikTok accounts (TikTok: drafts sent to the owner's inbox only). It accesses only the channel/page identifiers and the status of the videos it uploads, in order to upload videos,
 thumbnails and captions and schedule them. Authorizations are stored only on the owner's computer, encrypted with Windows
 DPAPI, one per channel. No data is sent to other servers, sold, shared, or used for advertising or AI training. Use of
 information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
 including the Limited Use requirements. Access can be revoked at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and in the Facebook and TikTok app settings.
+<strong>Data deletion:</strong> the app has no servers and stores nothing outside the owner's computer; revoke access on each platform and delete the local encrypted authorizations and operation log, or email the contact address below (handled within 30 days).</p>
 
-<footer>Contacto / Contact: <a href="mailto:marayyyeliter2216@gmail.com">marayyyeliter2216@gmail.com</a> · <a href="index.html">Inicio</a></footer>
+<footer>Contacto / Contact: <a href="mailto:marayyyeliter2216@gmail.com">marayyyeliter2216@gmail.com</a> · <a href="index.html">Inicio</a> · <a href="terminos.html">Condiciones</a></footer>
 </body>
 </html>
