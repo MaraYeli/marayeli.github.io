@@ -11,7 +11,7 @@
 </head>
 <body>
 <h1>Política de privacidad de Publicador Productora</h1>
-<p>Última actualización: 22 de diciembre de 2026.</p>
+<p>Última actualización: 23 de diciembre de 2026.</p>
 
 <h2>1. Quién usa la aplicación</h2>
 <p>Publicador Productora es una herramienta de escritorio de uso exclusivo de su propietaria. Solo se conecta a sus propias
@@ -21,13 +21,13 @@ cuentas: los canales de YouTube, las páginas de Facebook e Instagram y las cuen
 <ul>
  <li><strong>YouTube (API de datos de YouTube):</strong> identificador del canal autorizado, lista de sus subidas recientes y el estado de los vídeos que la propia herramienta sube. Lo usa para comprobar que publica en el canal correcto, subir vídeos, miniaturas y subtítulos, y programar su publicación.</li>
  <li><strong>Facebook e Instagram (API Graph de Meta):</strong> identificador de la página y de la cuenta de Instagram vinculada, el límite de publicación disponible, la lista de publicaciones recientes de la propia página (solo para no publicar dos veces lo mismo) y el estado de las publicaciones que la herramienta crea. Lo usa para publicar Reels e historias.</li>
- <li><strong>TikTok (Content Posting API):</strong> información básica del perfil autorizado (identificador y nombre) y el estado de los vídeos que la herramienta envía. Lo usa únicamente para enviar vídeos como borrador a la bandeja de la propia cuenta; la propietaria los revisa y publica desde la aplicación de TikTok.</li>
+ <li><strong>TikTok e Instagram (a través de Buffer):</strong> la herramienta envía a la cuenta de Buffer de la propietaria el vídeo, el texto y la hora aprobados, y lee el estado de esas publicaciones. Buffer los publica en las cuentas de TikTok e Instagram que la propietaria ha conectado. Se aplica también la <a href="https://buffer.com/legal">política de Buffer</a>.</li>
 </ul>
-<p>No accede a datos de espectadores, comentarios, mensajes, estadísticas ni a cuentas de otras personas.</p>
+<p>En los canales propios también lee las estadísticas de los vídeos y los comentarios públicos (texto, nombre visible y fecha) para que la propietaria pueda consultarlos. Solo publica los comentarios y las respuestas que ella aprueba antes. No accede a mensajes privados ni a cuentas de otras personas.</p>
 
 <h2>3. Cómo se guardan</h2>
 <p>Las autorizaciones se guardan únicamente en el ordenador de la propietaria, cifradas con la protección de datos de
-Windows (DPAPI), con un archivo separado por canal. La herramienta guarda además, en ese mismo ordenador, un registro de sus operaciones (identificadores de los vídeos y publicaciones creados, fechas y resultados) para evitar duplicados y poder revisar incidencias. No se envían a ningún servidor propio ni de terceros, no se venden,
+Windows (DPAPI), con un archivo separado por canal. La herramienta guarda además, en ese mismo ordenador, un registro de sus operaciones (identificadores de los vídeos y publicaciones creados, fechas y resultados) para evitar duplicados y poder revisar incidencias. Las autorizaciones y el registro no se envían a ningún servidor propio ni de terceros, no se venden,
 no se comparten y no se usan para publicidad ni para entrenar modelos de inteligencia artificial.</p>
 <p>Las autorizaciones se conservan hasta que la propietaria las retira; el registro de operaciones se conserva mientras se usa la herramienta.</p>
 <p>El uso que hace esta aplicación de la información recibida de las API de Google cumple la
@@ -59,9 +59,9 @@ incluidos los requisitos de uso limitado.</p>
 
 <h2>English summary</h2>
 <p>Publicador Productora is a private desktop tool used only by its owner on her own YouTube channels, Facebook/Instagram
-pages and TikTok accounts (TikTok: drafts sent to the owner's inbox only). It accesses only the channel/page identifiers and the status of the videos it uploads, in order to upload videos,
-thumbnails and captions and schedule them. Authorizations are stored only on the owner's computer, encrypted with Windows
-DPAPI, one per channel. No data is sent to other servers, sold, shared, or used for advertising or AI training. Use of
+pages and TikTok accounts (TikTok and some Instagram posts are scheduled through the owner's Buffer account). It accesses only the channel/page identifiers, the status of the videos it uploads, and the statistics and public comments of the owner's own videos, in order to upload videos,
+thumbnails and captions, schedule them, and post only the comments and replies the owner has approved. Authorizations are stored only on the owner's computer, encrypted with Windows
+DPAPI, one per channel. Beyond what each platform and Buffer need in order to publish, no data is sent to other servers. Data is not sold, shared, or used for advertising or AI training. Use of
 information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
 including the Limited Use requirements. Access can be revoked at
